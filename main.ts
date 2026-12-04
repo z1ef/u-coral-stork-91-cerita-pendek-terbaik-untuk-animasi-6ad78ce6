@@ -9,7 +9,9 @@ import { join } from "node:path";
 // on in every ship that makes it home. A clear emotional arc
 // (longing / loss / hope), a single location, and concrete images a camera
 // can follow: the cliff, the lamp, the waves, the golden light, the drawing
-// left on the porch at dawn.
+// left on the porch at dawn. That final image is the proof the arc closes:
+// the memory she gave away comes back as a gift from a child she saved,
+// so the story ends on hope without a word of dialogue.
 const STORY =
   "Di ujung tebing, Nara menjaga mercusuar yang cahayanya bukan api, melainkan kenangan. Setiap malam, ia membakar satu kenangan ke dalam lampu: tawa ayahnya, bau hujan pertama, lagu yang dinyanyikan ibu sebelum tidur. Cahaya itu menuntun kapal-kapal pulang.\n" +
   "\n" +
